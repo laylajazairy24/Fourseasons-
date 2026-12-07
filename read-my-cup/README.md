@@ -2,8 +2,12 @@
 
 An interactive coffee cup reading ritual. CCT360 Final Project: Expressive Interfaces.
 
-**Live site:** _add GitHub Pages link_
-**Repository:** _add repo link_
+**Live site:** _ https://laylajazairy24.github.io/Fourseasons-/read-my-cup/
+<img width="741" height="62" alt="image" src="https://github.com/user-attachments/assets/b5a9ff63-4353-4939-b505-8e7cbf571ef0" />
+
+**Repository:**_https://github.com/laylajazairy24/Fourseasons-/tree/main/read-my-cup
+ <img width="892" height="62" alt="image" src="https://github.com/user-attachments/assets/1762636f-9a7f-4e48-a4f7-451f3d8cae81" />
+
 
 ## Concept
 In many Arab homes, after a cup of thick, unfiltered coffee, the cup is flipped onto its saucer. Once it dries, someone (usually a grandmother) reads the shapes left by the grounds. This site turns that ritual into an interface. You don't click "next". You have to grind, heat, wait and look, the way the real ritual works. The interface is about slowing down.
@@ -22,8 +26,8 @@ In many Arab homes, after a cup of thick, unfiltered coffee, the cup is flipped 
 ## Features and where they were taught
 | Feature | Used for | Class |
 |---|---|---|
-| `addEventListener` (click, mousemove, mousedown, mouseup, scroll) + `window.onresize` | All interactions | 3, 5, 9 |
-| `event.clientX/Y`, `getBoundingClientRect()` + scaling | Mouse position on stretched canvases | 5, 11 |
+| `addEventListener` (click, mousemove, mousedown, mouseup, scroll) + `window.onresize` | All interactions | weeks 3, 5, 9 |
+| `event.clientX/Y`, `getBoundingClientRect()` + scaling | Mouse position on stretched canvases |weeks 5, 11 |
 | `window.scroll` + position check | Intro text reveals | 5 |
 | Conditionals, logical operators | Scene logic, heat, distance checks | 5 |
 | Arrays, loops, `push`, `splice` | Particles, symbols, random fortunes, pattern grid | 6 |
@@ -45,7 +49,7 @@ sounds/       5 audio files (converted to .mp3)
 ```
 
 ## Credits
-- Concept, design, code: Layla
+- Concept, design, code: Laila
 - Graphics: all drawn with HTML canvas and CSS (no images)
 - Fonts: Amiri, Work Sans (Google Fonts)
 - Sounds (Freesound.org):
@@ -54,4 +58,4 @@ sounds/       5 audio files (converted to .mp3)
   - "coffee makers bubbling" by thenightingale: https://freesound.org/s/244797/
   - "mug clink double" by fossarts: https://freesound.org/s/669929/
   - "oriental middle east south american loop" by oymaldonado: https://freesound.org/s/545155/
-- AI use: Claude (Anthropic) was used to help develop the concept and write code. _Edit to match your course's declaration format._
+- AI use: Claude (Anthropic) I explained my idea and Claude suggested ways I could implement it and how I should organize my files. It also told me how to make the Canvas drawings. Claude was also used to debug my code. 
