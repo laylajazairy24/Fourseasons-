@@ -3,10 +3,8 @@
 An interactive coffee cup reading ritual. CCT360 Final Project: Expressive Interfaces.
 
 **Live site:** _ https://laylajazairy24.github.io/Fourseasons-/read-my-cup/
-<img width="741" height="62" alt="image" src="https://github.com/user-attachments/assets/b5a9ff63-4353-4939-b505-8e7cbf571ef0" />
 
 **Repository:**_https://github.com/laylajazairy24/Fourseasons-/tree/main/read-my-cup
- <img width="892" height="62" alt="image" src="https://github.com/user-attachments/assets/1762636f-9a7f-4e48-a4f7-451f3d8cae81" />
 
 
 ## Concept
